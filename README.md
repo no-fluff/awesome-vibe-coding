@@ -270,6 +270,12 @@
 ### &bull; Design
 
 <details>
+  <summary><strong><a href="https://nene.video/can-claude-make-videos">NENE Video MCP</a> <a href="https://github.com/tengbot/nene-video-mcp"><img src="https://raw.githubusercontent.com/no-fluff/awesome-vibe-coding/main/src/images/github.svg" width="16" height="16" alt="GitHub" align="absmiddle" /></a></strong> Zero-auth remote MCP server for creating 60fps motion graphics storyboards and preview visuals from coding agents.</summary>
+
+  <blockquote>NENE Video MCP lets Claude Code, Claude Desktop, ChatGPT, and Cursor plan 60fps motion graphics storyboards, draft preview images, and generate video concepts directly over Streamable HTTP with no API keys required. Includes a ready-to-paste setup guide and MIT-licensed companion bridge.</blockquote>
+</details>
+
+<details>
   <summary><strong><a href="https://www.superdesign.dev/">Superdesign</a> <a href="https://github.com/superdesigndev/superdesign"><img src="https://raw.githubusercontent.com/no-fluff/awesome-vibe-coding/main/src/images/github.svg" width="16" height="16" alt="GitHub" align="absmiddle" /></a></strong> Open source AI design agent for generating UI mockups and components inside IDEs.</summary>
 
   <blockquote>Superdesign integrates directly into VS Code, Cursor, Windsurf, and Claude Code to generate UI screens, wireframes, and reusable components from natural language prompts. Enables parallel design exploration and rapid prototyping within development environments, eliminating context switching between design and coding workflows.</blockquote>
